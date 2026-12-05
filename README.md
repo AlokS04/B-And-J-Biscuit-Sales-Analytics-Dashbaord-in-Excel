@@ -167,7 +167,7 @@ Watch the complete project explanation and dashboard demonstration:
 
 Data Analyst | Data Science Trainer | Power BI & Excel Developer
 
-**LinkedIn:** [Add Your LinkedIn Profile URL Here](https://www.linkedin.com/)
+**LinkedIn:** www.linkedin.com/in/shivharealok
 
 ## ⭐ Support
 
