@@ -1,10 +1,5 @@
 # B&J Biscuit Sales Analytics Dashboard | Microsoft Excel
 
-![Microsoft Excel](https://img.shields.io/badge/Microsoft-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Sales Dashboard](https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPOSITORY/main/sales-performance-dashboard.png)
-
-![Customer Dashboard](https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPOSITORY/main/customer-revenue-dashboard.png)
-
 ## 📌 Project Overview
 
 The **B&J Biscuit Sales Analytics Dashboard** is an interactive Microsoft Excel data analytics project designed to analyze sales performance, revenue distribution, profitability, customer behavior, and geographic sales trends.
@@ -76,19 +71,23 @@ The following KPIs and observations are based on the dashboard visualizations:
 ### Key Findings
 
 **1. Profitability Analysis**
+
 - Overall profit margin is displayed as 44%.
 - Shortbread is identified as the most profitable brand.
 - Houston is identified as the most profitable location.
 
 **2. Customer Analysis**
+
 - Robert Hernandez is identified as the most profitable customer.
 - Robert Hernandez also appears as the highest revenue contributor in the Top 5 Customers chart.
 - The 15–29 age group is highlighted as the most profitable age group in the first dashboard.
 
 **3. Salesperson Performance**
+
 - Travis Doyle is identified as the top salesperson.
 
 **4. Revenue Trend Analysis**
+
 - Quarterly revenue contribution:
   - Q1: 35.9%
   - Q2: 35.0%
@@ -98,41 +97,55 @@ The following KPIs and observations are based on the dashboard visualizations:
 - Weekend revenue contribution: 27.4%.
 
 **5. Customer Demographics**
+
 - Male revenue contribution: 84.4%.
 - Female revenue contribution: 9.5%.
 - Other revenue contribution: 6.1%.
 
 **6. Product Analysis**
+
 - Expensive product category contributes approximately 90% of the displayed revenue distribution.
 - Less expensive product category contributes approximately 10%.
 
 **7. Payment Analysis**
+
 - The dashboard compares Cash, Credit Card, Debit Card, and Mobile Payment revenue.
 - Debit Card has the highest displayed revenue among the four payment methods.
 
 ## 📸 Dashboard Preview
 
-### Sales Performance Dashboard
+### 1. Sales Performance Dashboard
 
 ![Sales Performance Dashboard](./sales-performance-dashboard.png)
 
-
-### Customer & Revenue Analysis Dashboard
+### 2. Customer & Revenue Analysis Dashboard
 
 ![Customer Revenue Dashboard](./customer-revenue-dashboard.png)
 
 ## 📁 Project Structure
 
+All project files are uploaded directly into the main branch of this GitHub repository.
+
 ```text
 B-J-Biscuit-Sales-Analytics/
 │
-├── Excel-Project/
-├── Dataset/
-├── Dashboard-Screenshots/
-├── Documentation/
 ├── README.md
-└── LICENSE
+│
+├── B&J_Biscuit_Sales_Analytics.xlsm
+│
+├── sales-performance-dashboard.png
+│
+└── customer-revenue-dashboard.png
 ```
+
+### Project Files
+
+| File Name | Description |
+|---|---|
+| `README.md` | Project overview and documentation |
+| `B&J_Biscuit_Sales_Analytics.xlsm` | Complete Excel analytics dashboard |
+| `sales-performance-dashboard.png` | Sales performance dashboard preview |
+| `customer-revenue-dashboard.png` | Customer and revenue dashboard preview |
 
 ## 🎥 Project Explanation Video
 
@@ -146,7 +159,7 @@ Watch the complete project explanation and dashboard demonstration:
 
 Data Analyst | Data Science Trainer | Power BI & Excel Developer
 
-**LinkedIn:** www.linkedin.com/in/shivharealok
+**LinkedIn:** [Add Your LinkedIn Profile URL Here](https://www.linkedin.com/)
 
 ## ⭐ Support
 
@@ -156,5 +169,6 @@ Your feedback and suggestions are always welcome!
 
 ---
 
-**Project Category:** Data Analytics | Sales Analysis | Business Intelligence  
+**Project Category:** Data Analytics | Sales Analysis | Business Intelligence
+
 **Technology:** Microsoft Excel
