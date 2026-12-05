@@ -113,11 +113,12 @@ The following KPIs and observations are based on the dashboard visualizations:
 
 ### Sales Performance Dashboard
 
-![Sales Performance Dashboard](Dashboard-Screenshots/sales-performance-dashboard.png)
+![Sales Performance Dashboard](./sales-performance-dashboard.png)
+
 
 ### Customer & Revenue Analysis Dashboard
 
-![Customer Revenue Dashboard](Dashboard-Screenshots/customer-revenue-dashboard.png)
+![Customer Revenue Dashboard](./customer-revenue-dashboard.png)
 
 ## 📁 Project Structure
 
