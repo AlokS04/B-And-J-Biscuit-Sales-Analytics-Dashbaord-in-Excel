@@ -116,11 +116,21 @@ The following KPIs and observations are based on the dashboard visualizations:
 
 ### 1. Sales Performance Dashboard
 
-![Sales Performance Dashboard](./sales-performance-dashboard.png)
+
+## 📸 Dashboard Preview
+
+### Sales Performance Dashboard
+
+![Sales Performance Dashboard](https://raw.githubusercontent.com/AlokS04/B-And-J-Biscuit-Sales-Analytics-Dashbaord-in-Excel/main/sales-performance-dashboard.png)
+
+### Customer & Revenue Analysis Dashboard
+
+![Customer Revenue Dashboard](https://raw.githubusercontent.com/AlokS04/B-And-J-Biscuit-Sales-Analytics-Dashbaord-in-Excel/main/customer-revenue-dashboard.png)
+
+
 
 ### 2. Customer & Revenue Analysis Dashboard
 
-![Customer Revenue Dashboard](./customer-revenue-dashboard.png)
 
 ## 📁 Project Structure
 
