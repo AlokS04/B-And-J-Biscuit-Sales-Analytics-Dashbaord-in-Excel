@@ -1,8 +1,9 @@
 # B&J Biscuit Sales Analytics Dashboard | Microsoft Excel
 
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Data Analytics](https://img.shields.io/badge/Project-Data%20Analytics-blue?style=for-the-badge)
-![Dashboard](https://img.shields.io/badge/Interactive-Dashboard-purple?style=for-the-badge)
+![Sales Dashboard](https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPOSITORY/main/sales-performance-dashboard.png)
+
+![Customer Dashboard](https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPOSITORY/main/customer-revenue-dashboard.png)
 
 ## 📌 Project Overview
 
